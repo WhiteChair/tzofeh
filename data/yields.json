@@ -29,19 +29,19 @@
     },
     {
       "code": "CA",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "source": "Bank of Canada benchmark bond yields",
       "sourceUrl": "https://www.bankofcanada.ca/rates/interest-rates/canadian-bonds/",
       "method": "Benchmark bond yield, percent",
       "note": "The Bank of Canada does not publish a 1-year benchmark bond. The long-term benchmark is the 30-year point.",
       "yields": {
         "1Y": null,
-        "2Y": 3.44,
-        "3Y": 3.52,
+        "2Y": 3.45,
+        "3Y": 3.53,
         "5Y": 3.61,
         "7Y": 3.68,
         "10Y": 3.84,
-        "30Y": 4.18
+        "30Y": 4.19
       },
       "gaps": {
         "1Y": "not_published"
@@ -49,37 +49,37 @@
     },
     {
       "code": "GB",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "source": "Bank of England nominal gilt spot curve",
       "sourceUrl": "https://www.bankofengland.co.uk/statistics/yield-curves",
       "method": "Fitted zero-coupon spot rate, percent",
       "note": "Anderson–Sleath fitted nominal government spot curve. This is a spot rate, not a coupon-bond par yield.",
       "yields": {
-        "1Y": 4.4794,
-        "2Y": 4.7208,
-        "3Y": 4.8105,
-        "5Y": 4.8993,
-        "7Y": 5.0132,
-        "10Y": 5.2299,
-        "30Y": 5.7064
+        "1Y": 4.4884,
+        "2Y": 4.7274,
+        "3Y": 4.8151,
+        "5Y": 4.9036,
+        "7Y": 5.0182,
+        "10Y": 5.235,
+        "30Y": 5.7152
       },
       "gaps": {}
     },
     {
       "code": "DE",
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "source": "Deutsche Bundesbank, listed federal securities",
       "sourceUrl": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields/daily-term-structure-on-listed-federal-securities-651570",
       "method": "Par yield from the Svensson curve, annual coupon, percent",
       "note": "Yields derived from the Bundesbank term structure for listed federal securities with annual coupon payments.",
       "yields": {
-        "1Y": 3.03,
-        "2Y": 3.1,
-        "3Y": 3.09,
-        "5Y": 3.1,
-        "7Y": 3.18,
-        "10Y": 3.32,
-        "30Y": 3.68
+        "1Y": 3.01,
+        "2Y": 3.06,
+        "3Y": 3.05,
+        "5Y": 3.06,
+        "7Y": 3.14,
+        "10Y": 3.29,
+        "30Y": 3.64
       },
       "gaps": {}
     },
@@ -192,23 +192,23 @@
     },
     {
       "code": "IN",
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
       "source": "Financial Benchmarks India G-Sec par yield curve",
       "sourceUrl": "https://www.fbil.org.in/",
       "method": "Par yield, semi-annual YTM, percent per annum",
       "note": "FBIL par-yield curve. The figure used is the published semi-annual YTM, not the annualized column.",
       "yields": {
-        "1Y": 6.69,
-        "2Y": 6.88,
-        "3Y": 7.01,
+        "1Y": 6.7,
+        "2Y": 6.93,
+        "3Y": 7.03,
         "5Y": 7.21,
-        "7Y": 7.27,
-        "10Y": 7.33,
+        "7Y": 7.26,
+        "10Y": 7.34,
         "30Y": 7.79
       },
       "gaps": {}
     }
   ],
   "compoundingNote": "Yields are shown as each source publishes them. Compounding conventions differ by market and are not converted.",
-  "fetchedAt": "2026-12-04T10:52:43Z"
+  "fetchedAt": "2026-12-05T03:13:54Z"
 }
