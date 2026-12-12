@@ -11,36 +11,36 @@
   "countries": [
     {
       "code": "US",
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-11",
       "source": "U.S. Treasury daily par yield curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "method": "Par yield, percent per annum",
       "note": "Constant-maturity par yields published by the U.S. Treasury.",
       "yields": {
-        "1Y": 4.7,
-        "2Y": 4.78,
-        "3Y": 4.75,
-        "5Y": 4.78,
-        "7Y": 4.84,
-        "10Y": 4.93,
-        "30Y": 5.3
+        "1Y": 4.69,
+        "2Y": 4.74,
+        "3Y": 4.72,
+        "5Y": 4.73,
+        "7Y": 4.8,
+        "10Y": 4.88,
+        "30Y": 5.26
       },
       "gaps": {}
     },
     {
       "code": "CA",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "Bank of Canada benchmark bond yields",
       "sourceUrl": "https://www.bankofcanada.ca/rates/interest-rates/canadian-bonds/",
       "method": "Benchmark bond yield, percent",
       "note": "The Bank of Canada does not publish a 1-year benchmark bond. The long-term benchmark is the 30-year point.",
       "yields": {
         "1Y": null,
-        "2Y": 3.23,
-        "3Y": 3.3,
-        "5Y": 3.36,
-        "7Y": 3.44,
-        "10Y": 3.62,
+        "2Y": 3.19,
+        "3Y": 3.26,
+        "5Y": 3.33,
+        "7Y": 3.4,
+        "10Y": 3.59,
         "30Y": 4.04
       },
       "gaps": {
@@ -49,36 +49,36 @@
     },
     {
       "code": "GB",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "Bank of England nominal gilt spot curve",
       "sourceUrl": "https://www.bankofengland.co.uk/statistics/yield-curves",
       "method": "Fitted zero-coupon spot rate, percent",
       "note": "Anderson–Sleath fitted nominal government spot curve. This is a spot rate, not a coupon-bond par yield.",
       "yields": {
-        "1Y": 4.4604,
-        "2Y": 4.6554,
-        "3Y": 4.7163,
-        "5Y": 4.7876,
-        "7Y": 4.8992,
-        "10Y": 5.1156,
-        "30Y": 5.5968
+        "1Y": 4.4814,
+        "2Y": 4.6638,
+        "3Y": 4.7145,
+        "5Y": 4.7747,
+        "7Y": 4.8809,
+        "10Y": 5.0941,
+        "30Y": 5.5797
       },
       "gaps": {}
     },
     {
       "code": "DE",
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-11",
       "source": "Deutsche Bundesbank, listed federal securities",
       "sourceUrl": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields/daily-term-structure-on-listed-federal-securities-651570",
       "method": "Par yield from the Svensson curve, annual coupon, percent",
       "note": "Yields derived from the Bundesbank term structure for listed federal securities with annual coupon payments.",
       "yields": {
-        "1Y": 3.01,
-        "2Y": 3.03,
-        "3Y": 3.0,
-        "5Y": 3.0,
-        "7Y": 3.07,
-        "10Y": 3.21,
+        "1Y": 2.99,
+        "2Y": 2.97,
+        "3Y": 2.93,
+        "5Y": 2.94,
+        "7Y": 3.03,
+        "10Y": 3.18,
         "30Y": 3.59
       },
       "gaps": {}
@@ -192,23 +192,23 @@
     },
     {
       "code": "IN",
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-11",
       "source": "Financial Benchmarks India G-Sec par yield curve",
       "sourceUrl": "https://www.fbil.org.in/",
       "method": "Par yield, semi-annual YTM, percent per annum",
       "note": "FBIL par-yield curve. The figure used is the published semi-annual YTM, not the annualized column.",
       "yields": {
-        "1Y": 6.72,
-        "2Y": 6.9,
-        "3Y": 6.97,
-        "5Y": 7.12,
-        "7Y": 7.21,
-        "10Y": 7.28,
-        "30Y": 7.69
+        "1Y": 6.74,
+        "2Y": 6.89,
+        "3Y": 6.89,
+        "5Y": 7.11,
+        "7Y": 7.17,
+        "10Y": 7.2,
+        "30Y": 7.66
       },
       "gaps": {}
     }
   ],
   "compoundingNote": "Yields are shown as each source publishes them. Compounding conventions differ by market and are not converted.",
-  "fetchedAt": "2026-12-11T11:16:08Z"
+  "fetchedAt": "2026-12-12T11:37:49Z"
 }
