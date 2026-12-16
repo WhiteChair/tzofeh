@@ -11,18 +11,18 @@
   "countries": [
     {
       "code": "US",
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-15",
       "source": "U.S. Treasury daily par yield curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "method": "Par yield, percent per annum",
       "note": "Constant-maturity par yields published by the U.S. Treasury.",
       "yields": {
-        "1Y": 4.69,
-        "2Y": 4.72,
-        "3Y": 4.7,
-        "5Y": 4.7,
-        "7Y": 4.76,
-        "10Y": 4.86,
+        "1Y": 4.67,
+        "2Y": 4.67,
+        "3Y": 4.66,
+        "5Y": 4.66,
+        "7Y": 4.73,
+        "10Y": 4.84,
         "30Y": 5.24
       },
       "gaps": {}
@@ -132,19 +132,19 @@
     },
     {
       "code": "JP",
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-15",
       "source": "Japan Ministry of Finance JGB interest rates",
       "sourceUrl": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/index.htm",
       "method": "JGB yield, percent",
       "note": "Daily Japanese government bond yields published by the Ministry of Finance.",
       "yields": {
-        "1Y": 1.688,
-        "2Y": 1.791,
-        "3Y": 1.844,
-        "5Y": 2.025,
-        "7Y": 2.181,
-        "10Y": 2.591,
-        "30Y": 3.883
+        "1Y": 1.72,
+        "2Y": 1.817,
+        "3Y": 1.873,
+        "5Y": 2.055,
+        "7Y": 2.217,
+        "10Y": 2.621,
+        "30Y": 3.879
       },
       "gaps": {}
     },
@@ -172,19 +172,19 @@
     },
     {
       "code": "CN",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "source": "ChinaBond government bond yield curve (CCDC)",
       "sourceUrl": "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/more?locale=en_US",
       "method": "Yield to maturity, percent",
       "note": "The public ChinaBond government curve shows 3M, 6M, 1Y, 3Y, 5Y, 7Y, 10Y and 30Y. There is no 2Y point on that page.",
       "yields": {
-        "1Y": 1.0804,
+        "1Y": 1.0604,
         "2Y": null,
-        "3Y": 1.0878,
-        "5Y": 1.238,
-        "7Y": 1.3129,
-        "10Y": 1.501,
-        "30Y": 1.938
+        "3Y": 1.0828,
+        "5Y": 1.2394,
+        "7Y": 1.3141,
+        "10Y": 1.5018,
+        "30Y": 1.9643
       },
       "gaps": {
         "2Y": "not_published"
@@ -210,5 +210,5 @@
     }
   ],
   "compoundingNote": "Yields are shown as each source publishes them. Compounding conventions differ by market and are not converted.",
-  "fetchedAt": "2026-12-15T15:51:45Z"
+  "fetchedAt": "2026-12-16T09:40:26Z"
 }
