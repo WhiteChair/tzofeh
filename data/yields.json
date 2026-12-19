@@ -11,19 +11,19 @@
   "countries": [
     {
       "code": "US",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "U.S. Treasury daily par yield curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "method": "Par yield, percent per annum",
       "note": "Constant-maturity par yields published by the U.S. Treasury.",
       "yields": {
-        "1Y": 4.73,
+        "1Y": 4.74,
         "2Y": 4.81,
-        "3Y": 4.81,
+        "3Y": 4.82,
         "5Y": 4.82,
-        "7Y": 4.89,
-        "10Y": 4.99,
-        "30Y": 5.38
+        "7Y": 4.88,
+        "10Y": 4.98,
+        "30Y": 5.37
       },
       "gaps": {}
     },
@@ -49,37 +49,37 @@
     },
     {
       "code": "GB",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "Bank of England nominal gilt spot curve",
       "sourceUrl": "https://www.bankofengland.co.uk/statistics/yield-curves",
       "method": "Fitted zero-coupon spot rate, percent",
       "note": "Anderson–Sleath fitted nominal government spot curve. This is a spot rate, not a coupon-bond par yield.",
       "yields": {
-        "1Y": 4.2831,
-        "2Y": 4.4363,
-        "3Y": 4.488,
-        "5Y": 4.5783,
-        "7Y": 4.7188,
-        "10Y": 4.9714,
-        "30Y": 5.5912
+        "1Y": 4.2927,
+        "2Y": 4.4828,
+        "3Y": 4.5525,
+        "5Y": 4.6506,
+        "7Y": 4.7897,
+        "10Y": 5.0402,
+        "30Y": 5.648
       },
       "gaps": {}
     },
     {
       "code": "DE",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Deutsche Bundesbank, listed federal securities",
       "sourceUrl": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields/daily-term-structure-on-listed-federal-securities-651570",
       "method": "Par yield from the Svensson curve, annual coupon, percent",
       "note": "Yields derived from the Bundesbank term structure for listed federal securities with annual coupon payments.",
       "yields": {
-        "1Y": 2.99,
-        "2Y": 2.97,
-        "3Y": 2.94,
-        "5Y": 2.95,
-        "7Y": 3.04,
-        "10Y": 3.19,
-        "30Y": 3.61
+        "1Y": 3.01,
+        "2Y": 3.03,
+        "3Y": 3.0,
+        "5Y": 2.99,
+        "7Y": 3.07,
+        "10Y": 3.23,
+        "30Y": 3.64
       },
       "gaps": {}
     },
@@ -150,18 +150,18 @@
     },
     {
       "code": "AU",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-16",
       "source": "Reserve Bank of Australia statistical table F2",
       "sourceUrl": "https://www.rba.gov.au/statistics/tables/",
       "method": "Interpolated Australian government bond yield, percent per annum",
       "note": "Table F2 publishes 2-, 3-, 5- and 10-year yields only.",
       "yields": {
         "1Y": null,
-        "2Y": 4.545,
-        "3Y": 4.418,
-        "5Y": 4.442,
+        "2Y": 4.465,
+        "3Y": 4.326,
+        "5Y": 4.34,
         "7Y": null,
-        "10Y": 4.762,
+        "10Y": 4.668,
         "30Y": null
       },
       "gaps": {
@@ -172,7 +172,7 @@
     },
     {
       "code": "CN",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "ChinaBond government bond yield curve (CCDC)",
       "sourceUrl": "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/more?locale=en_US",
       "method": "Yield to maturity, percent",
@@ -180,11 +180,11 @@
       "yields": {
         "1Y": 1.0444,
         "2Y": null,
-        "3Y": 1.0784,
-        "5Y": 1.2248,
-        "7Y": 1.2903,
-        "10Y": 1.4908,
-        "30Y": 1.95
+        "3Y": 1.0887,
+        "5Y": 1.2498,
+        "7Y": 1.3257,
+        "10Y": 1.5054,
+        "30Y": 1.9665
       },
       "gaps": {
         "2Y": "not_published"
@@ -192,23 +192,23 @@
     },
     {
       "code": "IN",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Financial Benchmarks India G-Sec par yield curve",
       "sourceUrl": "https://www.fbil.org.in/",
       "method": "Par yield, semi-annual YTM, percent per annum",
       "note": "FBIL par-yield curve. The figure used is the published semi-annual YTM, not the annualized column.",
       "yields": {
-        "1Y": 6.7,
-        "2Y": 6.64,
-        "3Y": 6.9,
-        "5Y": 7.12,
-        "7Y": 7.19,
-        "10Y": 7.22,
-        "30Y": 7.67
+        "1Y": 6.71,
+        "2Y": 6.67,
+        "3Y": 6.93,
+        "5Y": 7.14,
+        "7Y": 7.18,
+        "10Y": 7.21,
+        "30Y": 7.69
       },
       "gaps": {}
     }
   ],
   "compoundingNote": "Yields are shown as each source publishes them. Compounding conventions differ by market and are not converted.",
-  "fetchedAt": "2026-12-18T01:06:01Z"
+  "fetchedAt": "2026-12-19T00:58:37Z"
 }
