@@ -29,19 +29,19 @@
     },
     {
       "code": "CA",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "source": "Bank of Canada benchmark bond yields",
       "sourceUrl": "https://www.bankofcanada.ca/rates/interest-rates/canadian-bonds/",
       "method": "Benchmark bond yield, percent",
       "note": "The Bank of Canada does not publish a 1-year benchmark bond. The long-term benchmark is the 30-year point.",
       "yields": {
         "1Y": null,
-        "2Y": 3.27,
-        "3Y": 3.35,
-        "5Y": 3.43,
-        "7Y": 3.53,
-        "10Y": 3.73,
-        "30Y": 4.15
+        "2Y": 3.24,
+        "3Y": 3.32,
+        "5Y": 3.4,
+        "7Y": 3.5,
+        "10Y": 3.7,
+        "30Y": 4.13
       },
       "gaps": {
         "1Y": "not_published"
@@ -172,19 +172,19 @@
     },
     {
       "code": "CN",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "source": "ChinaBond government bond yield curve (CCDC)",
       "sourceUrl": "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/more?locale=en_US",
       "method": "Yield to maturity, percent",
       "note": "The public ChinaBond government curve shows 3M, 6M, 1Y, 3Y, 5Y, 7Y, 10Y and 30Y. There is no 2Y point on that page.",
       "yields": {
-        "1Y": 1.0431,
+        "1Y": 1.0499,
         "2Y": null,
-        "3Y": 1.1208,
-        "5Y": 1.2752,
-        "7Y": 1.348,
-        "10Y": 1.5367,
-        "30Y": 1.948
+        "3Y": 1.1333,
+        "5Y": 1.2819,
+        "7Y": 1.3501,
+        "10Y": 1.5497,
+        "30Y": 1.9613
       },
       "gaps": {
         "2Y": "not_published"
@@ -210,5 +210,5 @@
     }
   ],
   "compoundingNote": "Yields are shown as each source publishes them. Compounding conventions differ by market and are not converted.",
-  "fetchedAt": "2026-12-25T01:59:34Z"
+  "fetchedAt": "2026-12-26T01:55:46Z"
 }
